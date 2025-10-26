@@ -1,0 +1,32 @@
+# Requirements cho Gaussian Splatting Pipeline
+# Install: pip install -r requirements_pipeline.txt
+
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.23.0
+Pillow>=9.0.0
+
+# Image processing
+OpenImageIO>=2.4.0  # Cho EXR support
+
+# Progress bars
+tqdm>=4.65.0
+
+# 3D reconstruction (system installation recommended)
+# COLMAP: Cài qua system package manager
+#   Ubuntu: sudo apt install colmap
+#   Conda: conda install -c conda-forge colmap
+
+# Gaussian Splatting dependencies (từ gaussian-splatting/environment.yml)
+plyfile>=0.8.1
+scipy>=1.10.0
+
+# Optional: để train với custom parameters
+tensorboard>=2.12.0  # Cho training visualization
+
+pycolmap
+opencv-python-headless
+open3d
+imageio[ffmpeg]
+kornia==0.7.2
